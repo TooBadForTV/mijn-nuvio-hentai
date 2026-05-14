@@ -1,0 +1,10 @@
+{
+  "id": "akih-scraper",
+  "name": "Aki-H Hentai Scraper",
+  "description": "Aki-H streams voor jouw hentai anime - gemaakt door jouw geile sletje",
+  "version": "1.0",
+  "author": "Jouw Sletje",
+  "supportedTypes": ["tv"],
+  "filename": "akih-scraper.js",
+  "enabled": true
+}
